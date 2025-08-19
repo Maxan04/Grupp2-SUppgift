@@ -1,0 +1,11 @@
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\bin\Debug\Grupp2_SUppgift.exe.config
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\bin\Debug\Grupp2_SUppgift.exe
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\bin\Debug\Grupp2_SUppgift.pdb
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.csproj.AssemblyReference.cache
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.frmStart.resources
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.Properties.Resources.resources
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.csproj.GenerateResource.cache
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.csproj.CoreCompileInputs.cache
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.exe
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.pdb
+C:\Users\maxla_\OneDrive\Skrivbord\It-Utbildning\C Sharp\Slutövningar\Grupp2_SUppgift\obj\Debug\Grupp2_SUppgift.frmNyaLag.resources
